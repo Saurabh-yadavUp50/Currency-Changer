@@ -1,0 +1,20 @@
+let currencyCountry = {
+  USD:"US", EUR:"EU", GBP:"GB", INR:"IN", AUD:"AU", CAD:"CA", SGD:"SG", NZD:"NZ",
+  JPY:"JP", CNY:"CN", HKD:"HK", CHF:"CH", SEK:"SE", NOK:"NO", DKK:"DK", RUB:"RU",
+  BRL:"BR", ZAR:"ZA", MXN:"MX", AED:"AE", SAR:"SA", QAR:"QA", KWD:"KW", BHD:"BH",
+  OMR:"OM", KRW:"KR", TRY:"TR", THB:"TH", MYR:"MY", IDR:"ID", PHP:"PH", PKR:"PK",
+  BDT:"BD", LKR:"LK", NPR:"NP", VND:"VN", EGP:"EG", NGN:"NG", ARS:"AR", CLP:"CL",
+  COP:"CO", PEN:"PE", UYU:"UY", PYG:"PY", BOB:"BO", CRC:"CR", DOP:"DO", GTQ:"GT",
+  HNL:"HN", JMD:"JM", TTD:"TT", BZD:"BZ", HTG:"HT", XCD:"AG", BSD:"BS", KYD:"KY",
+  CUP:"CU", PLN:"PL", CZK:"CZ", HUF:"HU", RON:"RO", BGN:"BG", HRK:"HR", RSD:"RS",
+  BAM:"BA", MKD:"MK", ALL:"AL", ISK:"IS", GEL:"GE", AMD:"AM", AZN:"AZ", BYN:"BY",
+  UAH:"UA", MDL:"MD", KZT:"KZ", UZS:"UZ", TMT:"TM", KGS:"KG", TJS:"TJ", AFN:"AF",
+  IRR:"IR", IQD:"IQ", JOD:"JO", LBP:"LB", SYP:"SY", YER:"YE", MAD:"MA", TND:"TN",
+  DZD:"DZ", LYD:"LY", SDG:"SD", ETB:"ET", KES:"KE", TZS:"TZ", UGX:"UG", RWF:"RW",
+  BIF:"BI", GHS:"GH", XOF:"SN", XAF:"CM", MGA:"MG", MUR:"MU", SCR:"SC", ZMW:"ZM",
+  ZWL:"ZW", MWK:"MW", MZN:"MZ", SZL:"SZ", LSL:"LS", NAD:"NA", BWP:"BW", GMD:"GM",
+  SLL:"SL", LRD:"LR", CDF:"CD", AOA:"AO", GNF:"GN", CVE:"CV", STN:"ST", DJF:"DJ",
+  SOS:"SO", BTN:"BT", MVR:"MV", MMK:"MM", LAK:"LA", KHR:"KH", BND:"BN", FJD:"FJ",
+  PGK:"PG", SBD:"SB", TOP:"TO", WST:"WS", VUV:"VU", XPF:"PF", KPW:"KP", MNT:"MN",
+  TWD:"TW", GYD:"GY", SRD:"SR", ANG:"CW", AWG:"AW", MOP:"MO"
+};
